@@ -1,4 +1,4 @@
-# How to Setup a Spring Boot App with Angular Front-end
+# How to Setup a Spring Boot App with Angular Front-End
 ## Before starting these steps please make sure to have the following:
 * IntelliJ
 * GitHub

@@ -33,15 +33,19 @@
 2. In the sidebar, pick `Static Web`, then `Angular CLI`
 3. Click next, then enter the following paramaters:
 * **Module Name**: App-Name-Web
-* **Content Root**: repoRoot/AppName/front-end-code
+* **Content Root**: repoRoot/AppName/app-name-web
 * **Module File Location**: Same as content root
 * **Node Interpreter and Angular CLI**: Leave as default
 * Uncheck **"Use the default project setup"**
 4. In the terminal, prompts will begin to show
 5. For "Would you like to add Angular routing? - Enter `y`
 6. For stylesheet - Select `SCSS`
-7. The app will now be generated and placed in the "front-end-code" folder
+7. The app will now be generated and placed in the "app-name-web" folder
+8. In order to make the app build in the correct folder, open your angular.json file and change the "outputPath" to "../src/main/resources/static"
+9. The above step will make it so "ng build" outputs the static web files directly into the Spring Boot "static" folder, which is served up when running the spring app
+10. In a new terminal, navigate to the "app-name-web" folder and run `ng build`
 ### Making Your App Run
 1. Right click on your app folder and select `Open Module Settings`
 2. In the sidebar, click on `Project`
 3. For the project SDK, choose the OpenJDK 13 from earlier
+4. 

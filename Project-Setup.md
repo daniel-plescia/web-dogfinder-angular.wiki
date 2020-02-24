@@ -27,6 +27,8 @@
 8. Module name should match the name of your folder in step 2
 9. Content root should be the folder you created in step 2
 10. Module file location should be the folder you created in step 2
+11. Open the gitignore that is located inside your new spring boot app
+12. Add `/src/main/resources/static/` to the gitignore file to avoid committing "built" web files
 11. Your app should now be setup. Now on to Angular Setup 
 ### Angular Setup
 1. Right click on your app folder and select `New > Module`
